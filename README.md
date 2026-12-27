@@ -32,6 +32,10 @@ A web-based university management system designed to manage academic and adminis
 - Fee management and notices
 - Role-based access control
 
+Project Screenshots
+
+1. University Management & Information System
+
 [View Project Documentation](projects/university-management-system/README.md)
 
 ---
@@ -49,6 +53,8 @@ A team-based project designed to manage pharmaceutical products, inventory, sale
 - Role-based access control
 - Dashboard and business reports
 - REST API with token authentication
+
+2. Pharma Insight
 
 [View Project Documentation](projects/pharma-insight/README.md)
 
@@ -69,6 +75,10 @@ An online tea shopping platform where customers can browse products, manage shop
 - Order processing and inventory management
 - Admin dashboard and sales statistics
 
+3. Tealeaf Bliss
+
+
+
 [View Project Documentation](projects/tealeaf-bliss/README.md)
 
 ---
@@ -86,6 +96,8 @@ An academic hardware and IoT-based project designed to assist paralysis patients
 - Movement and fall detection
 - Wireless communication concept
 - LCD-based information display
+
+4. Automated Paralysis Patient Healthcare System
 
 [View Project Documentation](projects/automated-paralysis-healthcare/README.md)
 
