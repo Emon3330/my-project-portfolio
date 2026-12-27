@@ -57,3 +57,7 @@ The platform is designed to simplify online tea shopping while providing shop ow
 
 ### 6. Administrative Dashboard
 - Separate admin
+
+**Source Code:** Private repository. Available upon request for review.
+
+**Live Demo:** Not currently available.

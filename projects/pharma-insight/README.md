@@ -102,8 +102,8 @@ Screenshots will be added here to demonstrate the application's interface and fu
 
 The complete source code is maintained in a separate GitHub repository.
 
-[View Source Code](#)
+**Source Code:** Private repository. Available upon request for review.
 
----
+**Live Demo:** Not currently available.
 
 *This project demonstrates practical experience in Laravel development, database management, API development, authentication, and business application architecture.*

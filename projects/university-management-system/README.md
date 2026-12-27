@@ -55,3 +55,7 @@ The platform is designed to simplify university management by integrating multip
 - Maintain student attendance records.
 - Manage attendance information.
 - Monitor student participation
+
+**Source Code:** Private repository. Available upon request for review.
+
+**Live Demo:** Not currently available.
