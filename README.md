@@ -32,7 +32,6 @@ A web-based university management system designed to manage academic and adminis
 - Fee management and notices
 - Role-based access control
 
-Project Screenshots
 
 #### Project Screenshots
 
