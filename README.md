@@ -34,7 +34,15 @@ A web-based university management system designed to manage academic and adminis
 
 Project Screenshots
 
-1. University Management & Information System
+#### Project Screenshots
+
+![Admin Dashboard](projects/university-management-system/screenshots/Admin/Dashboard.png)
+
+![Student Dashboard](projects/university-management-system/screenshots/Student/Student_Dashboard.png)
+
+![Course Management](projects/university-management-system/screenshots/Admin/Course_management.png)
+
+![Teacher Dashboard](projects/university-management-system/screenshots/Teacher/Teacher_dashboard.png)
 
 [View Project Documentation](projects/university-management-system/README.md)
 
@@ -54,7 +62,15 @@ A team-based project designed to manage pharmaceutical products, inventory, sale
 - Dashboard and business reports
 - REST API with token authentication
 
-2. Pharma Insight
+#### Project Screenshots
+
+![Admin Dashboard](projects/pharma-insight/screenshots/Admin_Dashboard_2.png)
+
+![Product Management](projects/pharma-insight/screenshots/Products.png)
+
+![Stock Management](projects/pharma-insight/screenshots/Stock_Management.png)
+
+![Sales and Invoice](projects/pharma-insight/screenshots/Sales_%26_Invoice.png)
 
 [View Project Documentation](projects/pharma-insight/README.md)
 
@@ -75,7 +91,15 @@ An online tea shopping platform where customers can browse products, manage shop
 - Order processing and inventory management
 - Admin dashboard and sales statistics
 
-3. Tealeaf Bliss
+#### Project Screenshots
+
+![Homepage](projects/tealeaf-bliss/screenshots/Homepage.png)
+
+![Product Details](projects/tealeaf-bliss/screenshots/Product.png)
+
+![Shopping Cart](projects/tealeaf-bliss/screenshots/Cart.png)
+
+![Admin Dashboard](projects/tealeaf-bliss/screenshots/Admin_Dashboard.png)
 
 
 
@@ -97,7 +121,15 @@ An academic hardware and IoT-based project designed to assist paralysis patients
 - Wireless communication concept
 - LCD-based information display
 
-4. Automated Paralysis Patient Healthcare System
+#### Project Screenshots
+
+![Complete Hardware Prototype](projects/automated-paralysis-healthcare/screenshots/Whole_project.jpg)
+
+![Second Hardware Prototype View](projects/automated-paralysis-healthcare/screenshots/Whole_project_2.jpg)
+
+![Arduino Mega 2560](projects/automated-paralysis-healthcare/screenshots/Arduino%20mega%202560.jpg)
+
+![System Flowchart](projects/automated-paralysis-healthcare/screenshots/Flowchart.png)
 
 [View Project Documentation](projects/automated-paralysis-healthcare/README.md)
 
